@@ -1,0 +1,7 @@
+node_modules
+bun.lock
+*.db
+*.db-shm
+*.db-wal
+.env
+mem0.local.json

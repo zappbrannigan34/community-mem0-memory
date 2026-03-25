@@ -1,0 +1,16 @@
+{
+  "name": "community-mem0-memory",
+  "version": "0.1.0",
+  "description": "Automatic LLM-based knowledge capture and recall plugin for OpenCode using mem0.ai",
+  "scripts": {
+    "test": "bun test tests/unit.test.ts",
+    "test:e2e": "bun test tests/e2e.test.ts --timeout 600000",
+    "test:all": "bun test tests/ --timeout 600000",
+    "deploy": "bun run scripts/deploy.ts",
+    "clean-memories": "bun run scripts/clean-memories.ts"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.3.2",
+    "@opencode-ai/sdk": "1.3.2"
+  }
+}
